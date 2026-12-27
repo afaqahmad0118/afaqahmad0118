@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Hi 👋, I'm Afaq Ahmad  
+Hi 👋, I'm Afaq Khan  
 A passionate Frontend Developer from Pakistan  
 
 🔭 I’m currently working on React.js and Next.js  
